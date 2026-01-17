@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Books at Home",
+  "description": "A sophisticated digital library powered by Open Library and Gemini AI, allowing users to explore millions of books, discover authors, and find local physical libraries from the comfort of their home.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
